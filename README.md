@@ -325,20 +325,69 @@ The system should be tested using unseen student records before it is used for a
 
 The following flowchart represents the complete process followed in this experiment.
 
-```mermaid
-flowchart TD
-    A([Start]) --> B[Select Engineering Problem]
-    B --> C[Prepare Base Prompt]
-    C --> D[Apply Different Prompting Techniques]
-    D --> E[Submit Prompts to ChatGPT]
-    E --> F[Collect AI Generated Outputs]
-    F --> G[Evaluate Responses]
-    G --> H[Compare Results]
-    H --> I[Select Best Prompting Technique]
-    I --> J[Prepare Refined Final Prompt]
-    J --> K[Engineering Validation]
-    K --> L([End])
-```
+                  +------------------+
+                  |      START       |
+                  +------------------+
+                           |
+                           v
+             +---------------------------+
+             | Select Engineering Problem|
+             +---------------------------+
+                           |
+                           v
+             +---------------------------+
+             |    Prepare Base Prompt    |
+             +---------------------------+
+                           |
+                           v
+             +---------------------------+
+             | Apply Different Prompting |
+             |        Techniques          |
+             +---------------------------+
+                           |
+                           v
+             +---------------------------+
+             |    Submit Prompts to      |
+             |          ChatGPT          |
+             +---------------------------+
+                           |
+                           v
+             +---------------------------+
+             | Collect AI-Generated      |
+             |         Outputs           |
+             +---------------------------+
+                           |
+                           v
+             +---------------------------+
+             |    Evaluate Responses     |
+             +---------------------------+
+                           |
+                           v
+             +---------------------------+
+             |      Compare Results     |
+             +---------------------------+
+                           |
+                           v
+             +---------------------------+
+             | Select Best Prompting     |
+             |        Technique          |
+             +---------------------------+
+                           |
+                           v
+             +---------------------------+
+             |  Prepare Refined Prompt   |
+             +---------------------------+
+                           |
+                           v
+             +---------------------------+
+             |   Engineering Validation |
+             +---------------------------+
+                           |
+                           v
+                  +------------------+
+                  |       END        |
+                  +------------------+
+
 
 # 6. COMPARISON OF AI-GENERATED RESPONSES
 
@@ -381,13 +430,8 @@ The responses are evaluated using a five-point rating scale.
 
 The following graph represents the illustrative total evaluation scores of different prompting techniques.
 
-```mermaid
-xychart-beta
-    title "Comparison of Prompting Techniques"
-    x-axis ["Naive", "Straightforward", "Role-Based", "Few-Shot", "Stepwise", "Constraint"]
-    y-axis "Evaluation Score" 0 --> 30
-    bar [15, 25, 29, 21, 29, 30]
-```
+<img width="953" height="455" alt="image" src="https://github.com/user-attachments/assets/fb7f3862-c854-49e3-9f98-ed77c37b1c92" />
+
 
 # 9. ANALYSIS AND OBSERVATIONS
 
@@ -480,20 +524,68 @@ Check whether the system produces understandable predictions and whether its res
 
 ### Engineering Validation Flowchart:
 
-```mermaid
-flowchart TD
-    A[Student Dataset] --> B[Data Preprocessing]
-    B --> C[Feature Selection]
-    C --> D[Train-Test Split]
-    D --> E[Random Forest Regression]
-    E --> F[Predict Examination Marks]
-    F --> G[Calculate Evaluation Metrics]
-    G --> H{Performance Acceptable?}
-    H -->|Yes| I[Validate and Display Results]
-    H -->|No| J[Improve Dataset or Model]
-    J --> B
-    I --> K[Final Prediction System]
-```
+             +----------------------+
+             |    STUDENT DATASET   |
+             +----------------------+
+                        |
+                        v
+             +----------------------+
+             |  DATA PREPROCESSING  |
+             +----------------------+
+                        |
+                        v
+             +----------------------+
+             |   FEATURE SELECTION  |
+             +----------------------+
+                        |
+                        v
+             +----------------------+
+             |    TRAIN-TEST SPLIT  |
+             +----------------------+
+                        |
+                        v
+             +----------------------+
+             | RANDOM FOREST MODEL  |
+             +----------------------+
+                        |
+                        v
+             +----------------------+
+             | PREDICT EXAMINATION  |
+             |        MARKS         |
+             +----------------------+
+                        |
+                        v
+             +----------------------+
+             | CALCULATE EVALUATION |
+             |       METRICS        |
+             +----------------------+
+                        |
+                        v
+                 /----------------\
+                /   Performance   \
+               <    Acceptable?    >
+                \                 /
+                 \----------------/
+                    /          \
+                  YES           NO
+                   |             |
+                   v             v
+          +----------------+  +------------------+
+          | Validate and   |  | Improve Dataset  |
+          | Display Result |  | or Model         |
+          +----------------+  +------------------+
+                   |             |
+                   v             |
+          +----------------+     |
+          | FINAL PREDICTION|    |
+          |     SYSTEM      |    |
+          +----------------+     |
+                   |             |
+                   v             |
+                  END            |
+                                 |
+                    <------------+
+
 
 ### Expected Validation Output:
 
